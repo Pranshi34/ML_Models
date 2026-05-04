@@ -1,0 +1,12 @@
+numpy
+pandas
+seaborn
+matplotlib
+scikit-learn
+tensorflow
+tensorboard
+streamlit
+imblearn
+
+langchain
+langchain_openai
